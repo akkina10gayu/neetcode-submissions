@@ -1,0 +1,9 @@
+class Solution:
+    def subsets(self, nums: List[int]) -> List[List[int]]:
+        if not nums:
+            return [[]]
+        result = [[]]
+        for val in nums:
+            for i in range(len(result)):
+                result.append(result[i]+[val])
+        return result
